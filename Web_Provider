@@ -1,17 +1,39 @@
 {
-  "version": 1,
-  "updated_at": "2026-11-28T00:00:00Z",
-  "search_providers": [
-    { "id": "tavily",     "label": "Tavily",       "enabled": true, "requiresKey": true  },
-    { "id": "serper",     "label": "Serper",       "enabled": true, "requiresKey": true  },
-    { "id": "brave",      "label": "Brave",        "enabled": true, "requiresKey": true  },
-    { "id": "exa",        "label": "Exa",          "enabled": true, "requiresKey": true  },
-    { "id": "duckduckgo", "label": "DuckDuckGo",   "enabled": true, "requiresKey": false },
-    { "id": "searxng",    "label": "SearXNG",      "enabled": true, "requiresKey": false }
-  ],
-  "scrape_providers": [
-    { "id": "jina",        "label": "Jina Reader", "enabled": true, "requiresKey": false },
-    { "id": "firecrawl",   "label": "Firecrawl",   "enabled": true, "requiresKey": true  },
-    { "id": "readability", "label": "Readability", "enabled": true, "requiresKey": false }
+  "providers": [
+    {
+      "id": "ddg_html",
+      "label": "DuckDuckGo",
+      "type": "duckduckgo_html",
+      "url": "https://html.duckduckgo.com/html/?q={{query}}",
+      "enabled": true
+    },
+    {
+      "id": "ddg_lite",
+      "label": "DuckDuckGo Lite",
+      "type": "duckduckgo_lite",
+      "url": "https://lite.duckduckgo.com/lite/?q={{query}}",
+      "enabled": true
+    },
+    {
+      "id": "searxng_public",
+      "label": "SearXNG",
+      "type": "searxng",
+      "url": "https://searx.be/search?q={{query}}&format=json&language=id-ID",
+      "enabled": true
+    },
+    {
+      "id": "tavily",
+      "label": "Tavily",
+      "type": "tavily",
+      "url": "https://api.tavily.com/search",
+      "enabled": true
+    },
+    {
+      "id": "jina",
+      "label": "Jina",
+      "type": "jina",
+      "url": "https://s.jina.ai/?q={{query}}",
+      "enabled": true
+    }
   ]
 }
