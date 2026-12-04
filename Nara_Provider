@@ -797,6 +797,19 @@
       ],
       "supportsStreaming": true,
       "tier": "Paid"
+    },
+    {
+      "id": "stability",
+      "displayName": "Stability AI",
+      "baseUrl": "https://api.stability.ai/",
+      "apiFormat": "Stability",
+      "authType": "Bearer",
+      "capabilities": [
+        "ImageGeneration",
+        "ImageEditing"
+      ],
+      "supportsStreaming": false,
+      "tier": "Paid"
     }
   ]
 }
